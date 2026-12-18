@@ -32,6 +32,24 @@
   ]
 }
 </script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0619BMTDJZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0619BMTDJZ');
+  document.addEventListener('click', function(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('.rbz') !== -1) {
+      gtag('event', 'rbz_download', { file_name: href.split('/').pop(), page_path: location.pathname });
+    } else if (href.indexOf('gumroad.com') !== -1) {
+      gtag('event', 'gumroad_click', { link_url: href, page_path: location.pathname });
+    }
+  });
+</script>
 </head>
 <body>
 <header class="topbar">
