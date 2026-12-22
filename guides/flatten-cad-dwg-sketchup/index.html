@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Flatten 2D CAD / DWG to Z=0 in SketchUp (Free Tool)</title>
+<meta name="description" content="Imported DWG lines floating on random Z elevations? Learn how to flatten 2D CAD floor plans to Z=0 in SketchUp fast without distorting arcs or hanging on 100k+ edges.">
+<meta name="author" content="Phung Tien KTS (Timmy)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://phungtienkts13.github.io/guides/flatten-cad-dwg-sketchup/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Flatten 2D CAD / DWG to Z=0 in SketchUp (Free Tool)">
+<meta property="og:image" content="https://phungtienkts13.github.io/assets/img/vn-flatten-pro.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Flatten 2D CAD / DWG to Z=0 in SketchUp (Free Tool)",
+  "author": { "@type": "Person", "name": "Phung Tien KTS (Timmy)", "url": "https://phungtienkts13.github.io/" },
+  "publisher": { "@type": "Person", "name": "Phung Tien KTS" },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "image": "https://phungtienkts13.github.io/assets/img/vn-flatten-pro.jpg",
+  "mainEntityOfPage": "https://phungtienkts13.github.io/guides/flatten-cad-dwg-sketchup/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Why won't my imported DWG create faces in SketchUp?", "acceptedAnswer": { "@type": "Answer", "text": "Usually a few lines or nested CAD blocks sit slightly above or below Z=0, preventing closed coplanar loops." } },
+    { "@type": "Question", "name": "How do I flatten a CAD plan in SketchUp for free?", "acceptedAnswer": { "@type": "Answer", "text": "Install the free standalone plugin VN Flatten Pro ($0+ on Gumroad), click Scan to inspect off-Z vertices, pick Fast Z=0 or 2D Faces, and click Flatten in one undoable step." } }
+  ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0619BMTDJZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0619BMTDJZ');
+  document.addEventListener('click', function(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (a && (a.getAttribute('href') || '').indexOf('gumroad.com') !== -1) {
+      gtag('event', 'gumroad_click', { link_url: a.getAttribute('href'), page_path: location.pathname });
+    }
+  });
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="../../index.html"><span class="brand-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><polygon points="12,2.5 20.5,7.2 20.5,16.8 12,21.5 3.5,16.8 3.5,7.2"/><path d="M12 2.5V12m0 0l8.5-4.8M12 12L3.5 7.2M12 12v9.5"/></svg></span><span>Phung Tien KTS</span><span class="brand-sub">SketchUp Tools</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../../index.html#catalog">Catalog</a>
+      <a href="../../free-sketchup-plugins/">Free Plugins</a>
+      <a href="../" aria-current="page">Guides</a>
+      <a href="https://www.youtube.com/@SoiDarealest" target="_blank" rel="noopener">YouTube</a>
+      <a class="nav-cta" href="https://phungtienkts.gumroad.com/" target="_blank" rel="noopener">Gumroad Store</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="crumb"><div class="container"><a href="../../index.html">Catalog</a> / <a href="../">Guides</a> / <strong>Flatten 2D CAD / DWG</strong></div></div>
+  <section class="section">
+    <div class="container guide-prose">
+      <span class="badge badge-free">Free Workflow · SketchUp 2017–2027</span>
+      <h1 style="font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin:12px 0 14px;">How to Flatten 2D CAD / DWG to Z = 0 in SketchUp</h1>
+      <p class="detail-lead">If imported floor plans from AutoCAD, VinaCAD, or ZWCAD refuse to form faces when you trace or Push/Pull walls, a few stray Z-elevations are almost always the culprit.</p>
+
+      <h2>Why Older Flatten Methods Freeze SketchUp</h2>
+      <ul>
+        <li><strong>Exploding nested CAD blocks:</strong> Turning hundreds of door/furniture symbols into loose edges balloons SketchUp's geometry count and slows every command.</li>
+        <li><strong>Scaling Z to near-zero:</strong> Non-uniform scaling leaves tilted micro-edges and breaks arcs inside blocks.</li>
+        <li><strong>Tiny dust segments:</strong> Sub-millimeter leftover lines leave invisible gaps in wall loops.</li>
+      </ul>
+
+      <h2>Fast 3-Step Workflow (Free, Pure Ruby)</h2>
+      <ol>
+        <li>Install <a href="../../plugins/vn-flatten-pro/" style="color:var(--accent);font-weight:700;">VN Flatten Pro</a> (free <code>$0+</code> standalone <code>.rbz</code> — no LibFredo6 needed).</li>
+        <li>Open the dialog to check <strong>off-Z vertices</strong>, vertical edges, and Z-spread in millimeters right on your imported DWG.</li>
+        <li>Pick one preset and run:
+          <ul>
+            <li><strong>Fast Z=0:</strong> keeps every CAD block intact and projects shared definitions once.</li>
+            <li><strong>Clean CAD:</strong> drops tiny dust edges, text/dims, and resets messy layer tags.</li>
+            <li><strong>2D Faces:</strong> flattens and generates faces ready to Push/Pull into walls.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <div class="guide-callout">
+        <strong>Download VN Flatten Pro Free ($0+)</strong><br>
+        Pure Ruby, works on Windows &amp; macOS (SketchUp 2017–2027), single-step Undo included.
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="btn btn-accent btn-sm" href="https://phungtienkts.gumroad.com/l/chbnc" target="_blank" rel="noopener">Free .RBZ on Gumroad</a>
+          <a class="btn btn-outline btn-sm" href="../../plugins/vn-flatten-pro/">Plugin Details</a>
+        </div>
+      </div>
+
+      <h2>Next Clean-Up Step Before Extruding Walls</h2>
+      <p>After flattening, run <a href="../../plugins/vn-clean-edge/" style="color:var(--accent);font-weight:700;">VN Clean Edge (Free $0+)</a> to erase dangling stray segments, and once your walls are extruded, use <a href="../../plugins/vn-solid-pro/" style="color:var(--accent);font-weight:700;">VN Solid Pro</a> to check watertightness in one click.</p>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container footer-grid"><div><strong style="color:var(--ink);">Phung Tien KTS (Timmy)</strong> · <a href="mailto:phungtien.kts@gmail.com" style="color:var(--accent);font-weight:600;">phungtien.kts@gmail.com</a></div><div class="footer-links"><a href="../../index.html">Catalog</a><a href="../../free-sketchup-plugins/">Free Plugins</a><a href="../">Guides</a></div></div></footer>
+</body>
+</html>

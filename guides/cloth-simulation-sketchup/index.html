@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Drape Real-Time Cloth, Curtains &amp; Pillows in SketchUp</title>
+<meta name="description" content="Watch a 25-second real-time SketchUp cloth simulation demo and learn how to drape custom curtains, tablecloths, and pillows directly onto your own furniture.">
+<meta name="author" content="Phung Tien KTS (Timmy)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://phungtienkts13.github.io/guides/cloth-simulation-sketchup/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Drape Real-Time Cloth, Curtains &amp; Pillows in SketchUp">
+<meta property="og:image" content="https://phungtienkts13.github.io/assets/img/flow-vn-cloth-pro.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Drape Real-Time Cloth, Curtains & Pillows in SketchUp",
+  "author": { "@type": "Person", "name": "Phung Tien KTS (Timmy)", "url": "https://phungtienkts13.github.io/" },
+  "publisher": { "@type": "Person", "name": "Phung Tien KTS" },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "image": "https://phungtienkts13.github.io/assets/img/flow-vn-cloth-pro.webp",
+  "mainEntityOfPage": "https://phungtienkts13.github.io/guides/cloth-simulation-sketchup/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Can you simulate cloth physics natively inside SketchUp?", "acceptedAnswer": { "@type": "Answer", "text": "Not with built-in tools alone. Using a native C++ physics extension like VN Cloth Pro V2 lets you drop, pin, smooth, and solidify fabric directly on your SketchUp groups." } },
+    { "@type": "Question", "name": "Does VN Cloth Pro V2 keep cloth from sliding off thin tables?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. V2 includes Coulomb friction, a Surface Grip slider, Virtual Floor Stop (Z=0), and Open-Sky BVH/CCD collisions." } }
+  ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0619BMTDJZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0619BMTDJZ');
+  document.addEventListener('click', function(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (a && (a.getAttribute('href') || '').indexOf('gumroad.com') !== -1) {
+      gtag('event', 'gumroad_click', { link_url: a.getAttribute('href'), page_path: location.pathname });
+    }
+  });
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="../../index.html"><span class="brand-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><polygon points="12,2.5 20.5,7.2 20.5,16.8 12,21.5 3.5,16.8 3.5,7.2"/><path d="M12 2.5V12m0 0l8.5-4.8M12 12L3.5 7.2M12 12v9.5"/></svg></span><span>Phung Tien KTS</span><span class="brand-sub">SketchUp Tools</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../../index.html#catalog">Catalog</a>
+      <a href="../../free-sketchup-plugins/">Free Plugins</a>
+      <a href="../" aria-current="page">Guides</a>
+      <a href="https://www.youtube.com/@SoiDarealest" target="_blank" rel="noopener">YouTube</a>
+      <a class="nav-cta" href="https://phungtienkts.gumroad.com/" target="_blank" rel="noopener">Gumroad Store</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="crumb"><div class="container"><a href="../../index.html">Catalog</a> / <a href="../">Guides</a> / <strong>Cloth Simulation in SketchUp</strong></div></div>
+  <section class="section">
+    <div class="container guide-prose">
+      <span class="badge badge-pro">Real-Time C++17 Solver · SketchUp 2017–2027</span>
+      <h1 style="font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin:12px 0 14px;">How to Drape Real-Time Cloth, Curtains &amp; Pillows in SketchUp</h1>
+      <p class="detail-lead">Generic 3D Warehouse curtains and bed throws rarely match your exact dimensions. Here is the quick workflow I use inside SketchUp with a native C++ physics engine.</p>
+
+      <div class="yt-short-wrap">
+        <iframe src="https://www.youtube.com/embed/0_jJlxK9JLU" title="Real-Time Cloth Draping in SketchUp (VN Cloth Pro)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+
+      <h2>Basic 3-Step Draping Workflow</h2>
+      <ol>
+        <li><strong>Assign roles:</strong> Mark your flat fabric mesh as <em>Cloth</em> and your table, bed, or 3D model as <em>Collider</em> (pin curtain top rings as <em>Pin</em>).</li>
+        <li><strong>Simulate live:</strong> Hit <em>Play</em> to watch the cloth settle with real gravity, friction, and self-collision — switch between silk, cotton, velvet, or leather presets.</li>
+        <li><strong>Smooth &amp; solidify:</strong> Click <em>Apply</em> and add 4 mm thickness so your curtains and throws catch realistic light in V-Ray or Enscape.</li>
+      </ol>
+
+      <div class="guide-callout">
+        <strong>Try VN Cloth Pro V2 (Built-in 7-Day Free Trial)</strong><br>
+        Windows SketchUp 2017–2027, includes 1-click Curtain Studio, wrinkled Pillow Maker, and Table/Bed Drape wizards.
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="btn btn-accent btn-sm" href="https://phungtienkts.gumroad.com/l/vncloth" target="_blank" rel="noopener">Get Lifetime Key ($5)</a>
+          <a class="btn btn-outline btn-sm" href="../../downloads/trials/VN_Cloth_Pro_V2.rbz" download>Download 7-Day Trial (.RBZ)</a>
+          <a class="btn btn-outline btn-sm" href="../../plugins/vn-cloth-pro/">Full Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container footer-grid"><div><strong style="color:var(--ink);">Phung Tien KTS (Timmy)</strong> · <a href="mailto:phungtien.kts@gmail.com" style="color:var(--accent);font-weight:600;">phungtien.kts@gmail.com</a></div><div class="footer-links"><a href="../../index.html">Catalog</a><a href="../../free-sketchup-plugins/">Free Plugins</a><a href="../">Guides</a></div></div></footer>
+</body>
+</html>

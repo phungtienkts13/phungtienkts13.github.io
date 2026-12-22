@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RoundCorner Crashing or Broken Quads in SketchUp? Tested Alternative (v1.3.1)</title>
+<meta name="description" content="Looking for a standalone RoundCorner alternative in SketchUp 2017–2027? See live SketchUp 2026 tests of VN Corner Pro v1.3.1 with QuadFace Tools, SUbD OpenSubdiv, and Vertex Tools 2.">
+<meta name="author" content="Phung Tien KTS (Timmy)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://phungtienkts13.github.io/guides/roundcorner-alternative-sketchup/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="RoundCorner Crashing or Broken Quads in SketchUp? Tested Alternative">
+<meta property="og:image" content="https://phungtienkts13.github.io/assets/img/vn-corner-subd-compare.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "RoundCorner Crashing or Broken Quads in SketchUp? Tested Alternative (v1.3.1)",
+  "author": { "@type": "Person", "name": "Phung Tien KTS (Timmy)", "url": "https://phungtienkts13.github.io/" },
+  "publisher": { "@type": "Person", "name": "Phung Tien KTS" },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "image": "https://phungtienkts13.github.io/assets/img/vn-corner-subd-compare.jpg",
+  "mainEntityOfPage": "https://phungtienkts13.github.io/guides/roundcorner-alternative-sketchup/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Why do small-radius bevels crash SketchUp?", "acceptedAnswer": { "@type": "Answer", "text": "Scaling connected wall or door geometry in place at 100x can trigger C++ crashes, especially on multi-hole doors. Isolating only the new bevel mesh inside a temporary group avoids that completely." } },
+    { "@type": "Question", "name": "Does Strict Quads actually work with SUbD and QuadFace Tools?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tested live in SketchUp 2026 with ThomThom's QuadFace Tools Analyzer and SUbD v2: saddle corners drop from 264 triangles (OFF) to 0 bevel triangles (ON) and subdivide with 31.9% fewer faces." } }
+  ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0619BMTDJZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0619BMTDJZ');
+  document.addEventListener('click', function(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (a && (a.getAttribute('href') || '').indexOf('gumroad.com') !== -1) {
+      gtag('event', 'gumroad_click', { link_url: a.getAttribute('href'), page_path: location.pathname });
+    }
+  });
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="../../index.html"><span class="brand-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><polygon points="12,2.5 20.5,7.2 20.5,16.8 12,21.5 3.5,16.8 3.5,7.2"/><path d="M12 2.5V12m0 0l8.5-4.8M12 12L3.5 7.2M12 12v9.5"/></svg></span><span>Phung Tien KTS</span><span class="brand-sub">SketchUp Tools</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../../index.html#catalog">Catalog</a>
+      <a href="../../free-sketchup-plugins/">Free Plugins</a>
+      <a href="../" aria-current="page">Guides</a>
+      <a href="https://www.youtube.com/@SoiDarealest" target="_blank" rel="noopener">YouTube</a>
+      <a class="nav-cta" href="https://phungtienkts.gumroad.com/" target="_blank" rel="noopener">Gumroad Store</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="crumb"><div class="container"><a href="../../index.html">Catalog</a> / <a href="../">Guides</a> / <strong>RoundCorner Alternative</strong></div></div>
+  <section class="section">
+    <div class="container guide-prose">
+      <span class="badge badge-pro">Tested in SketchUp 2026 · v1.3.1</span>
+      <h1 style="font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin:12px 0 14px;">RoundCorner Crashing or Messy Quads in SketchUp? Tested Solid Alternative</h1>
+      <p class="detail-lead">Real feedback from an architect rounding a 3 mm multi-ring glass door led directly to the v1.3.1 rewrite of VN Corner Pro — here is what actually caused the crash and the live test results with QuadFace Tools, SUbD, and Vertex Tools 2.</p>
+
+      <h2>What Actually Happens Under the Hood</h2>
+      <p>Two common failure points hit small-radius architectural fillets (2–6 mm on doors, cabinets, and window frames):</p>
+      <ul>
+        <li><strong>In-place 100× scaling on connected meshes:</strong> Scaling a whole wall/door group temporarily to avoid SketchUp's 0.001" tolerance can trigger BugSplats. In v1.3.1, only the isolated bevel mesh is created inside a temporary group and scaled back before exploding.</li>
+        <li><strong>Triangle pole fans on 3-way &amp; saddle corners:</strong> Standard latitude/longitude corner caps put 6 triangles at a pole. SketchUp still shows soft diagonals as dashed lines when Hidden Geometry is on, so you notice the real difference when passing the mesh to <strong>QuadFace Tools</strong> or <strong>SUbD</strong>.</li>
+      </ul>
+
+      <h2>Live Test Results (SketchUp 2026 + QuadFace Tools + SUbD v2)</h2>
+      <div class="table-wrap" style="margin:14px 0;">
+        <table class="spec-table">
+          <thead><tr><th>Model</th><th>Strict Quads OFF</th><th>Strict Quads ON (v1.3.1)</th><th>SUbD Level 1</th></tr></thead>
+          <tbody>
+            <tr><td>Pilaster Saddle (47 mm, 6s)</td><td>17.6% quads · 264 tris</td><td><strong>98.8% quads · 0 bevel tris</strong></td><td>2,256 → <strong>1,536 faces (-31.9%)</strong></td></tr>
+            <tr><td>Glass Door Frame (3 mm, 4s)</td><td>43.7% quads · 384 tris</td><td><strong>99.3% quads · 0 bevel tris</strong></td><td>Solid (manifold)</td></tr>
+            <tr><td>Box (47 mm, 6s)</td><td>86.9% quads · 48 tris</td><td><strong>100.0% quads · 0 tris</strong></td><td>2,832 → <strong>2,352 faces (-16.9%)</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="gallery-fig" style="margin:18px 0;">
+        <img src="../../assets/img/vn-corner-subd-compare.jpg" alt="Strict Quads OFF vs ON under real SUbD OpenSubdiv Level 1 in SketchUp 2026" width="960" height="540" loading="lazy">
+        <figcaption>Live SUbD Level 1 test in SketchUp 2026: compare the 3rd box (Strict Quads OFF, visible seam crease) with the 4th box (Strict Quads ON, smooth continuous rounding with 16.9% fewer faces).</figcaption>
+      </figure>
+
+      <div class="guide-callout">
+        <strong>Try VN Corner Pro v1.3.1 (No LibFredo6 Needed)</strong><br>
+        Standalone pure Ruby (.RBZ), Windows &amp; macOS, SketchUp 2017–2027. Includes 7-day trial or $5 one-time Gumroad license.
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="btn btn-accent btn-sm" href="https://phungtienkts.gumroad.com/l/vncorner" target="_blank" rel="noopener">Get VN Corner Pro ($5)</a>
+          <a class="btn btn-outline btn-sm" href="../../downloads/trials/VN_Corner_Pro_Trial_7d.rbz" download>Download 7-Day Trial (.RBZ)</a>
+          <a class="btn btn-outline btn-sm" href="../../plugins/vn-corner-pro/">Full Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container footer-grid"><div><strong style="color:var(--ink);">Phung Tien KTS (Timmy)</strong> · <a href="mailto:phungtien.kts@gmail.com" style="color:var(--accent);font-weight:600;">phungtien.kts@gmail.com</a></div><div class="footer-links"><a href="../../index.html">Catalog</a><a href="../../free-sketchup-plugins/">Free Plugins</a><a href="../">Guides</a></div></div></footer>
+</body>
+</html>

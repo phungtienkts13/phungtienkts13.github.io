@@ -1,11 +1,26 @@
-# Phung Tien KTS (Timmy) — Standalone SketchUp Plugins Catalog
+# Phung Tien KTS — SketchUp Plugins (Free & Pro, 2017–2027)
 
-Live visual catalog, documentation, and 7-day free trials for standalone **SketchUp 2017–2027** extensions built by a practicing architect in Vietnam.
+Standalone `.RBZ` SketchUp extensions built by a practicing architect (**Timmy**). Zero LibFredo6 or extra library dependencies required.
 
-- **Visual Catalog & 7-Day Free Trials:** [phungtienkts13.github.io](https://phungtienkts13.github.io/)
-- **Free SketchUp Plugins ($0+):** [phungtienkts13.github.io/free-sketchup-plugins](https://phungtienkts13.github.io/free-sketchup-plugins/)
-- **Gumroad Store:** [phungtienkts.gumroad.com](https://phungtienkts.gumroad.com/)
-- **YouTube Demos:** [@SoiDarealest](https://www.youtube.com/@SoiDarealest)
-- **Behance:** [phungtienarchitect](https://www.behance.net/phungtienarchitect)
-- **Pinterest:** [phungtienarchitect](https://www.pinterest.com/phungtienarchitect/)
-- **Support:** `phungtien.kts@gmail.com`
+- **Full Catalog:** https://phungtienkts13.github.io/
+- **Gumroad Store:** https://phungtienkts.gumroad.com/
+- **YouTube Demos:** https://www.youtube.com/@SoiDarealest
+
+## Free SketchUp Plugins ($0+)
+- [VN Flatten Pro — Flatten 2D CAD / DWG to Z=0](https://phungtienkts13.github.io/plugins/vn-flatten-pro/) (`https://phungtienkts.gumroad.com/l/chbnc`)
+- [VN Clean Edge — Purge Stray & Coplanar Edges](https://phungtienkts13.github.io/plugins/vn-clean-edge/) (`https://phungtienkts.gumroad.com/l/jqrwuq`)
+- [VN Calculator Pro — 3D Area & Length Takeoff](https://phungtienkts13.github.io/plugins/vn-calculator-pro/) (`https://phungtienkts.gumroad.com/l/vncalculator`)
+- [VN Scene Export Pro — Batch Export 4K PNG/JPG](https://phungtienkts13.github.io/plugins/vn-scene-export-pro/) (`https://phungtienkts.gumroad.com/l/vnsceneexport`)
+
+## Popular Pro Tools ($5–$10, 7-Day Trials)
+- [VN Corner Pro v1.3.1 — RoundCorner Alternative (0 bevel tris in QuadFace Tools & SUbD)](https://phungtienkts13.github.io/plugins/vn-corner-pro/)
+- [VN Cloth Pro V2 — 60 FPS C++ Cloth Simulation](https://phungtienkts13.github.io/plugins/vn-cloth-pro/) ([25s YouTube Short](https://youtube.com/shorts/0_jJlxK9JLU))
+- [VN Solid Pro — BVH Solid Inspector & Auto-Repair](https://phungtienkts13.github.io/plugins/vn-solid-pro/)
+- [VN PushPull Pro — Standalone Joint Push Pull](https://phungtienkts13.github.io/plugins/vn-pushpull-pro/)
+- [VN Surface Pro — Freeform Roofs, Waffle & Diagrid](https://phungtienkts13.github.io/plugins/vn-surface-pro/)
+
+## Practical Guides
+- [How to Flatten 2D CAD / DWG to Z=0 in SketchUp](https://phungtienkts13.github.io/guides/flatten-cad-dwg-sketchup/)
+- [RoundCorner Crashing or Messy Quads? Tested Alternative](https://phungtienkts13.github.io/guides/roundcorner-alternative-sketchup/)
+- [How to Drape Real-Time Cloth & Curtains in SketchUp](https://phungtienkts13.github.io/guides/cloth-simulation-sketchup/)
+- [How to Fix Non-Manifold Solids in SketchUp](https://phungtienkts13.github.io/guides/fix-non-manifold-solids-sketchup/)

@@ -58,6 +58,34 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does VN Corner Pro require LibFredo6?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. It is a single standalone pure-Ruby .RBZ package that works on Windows and macOS across SketchUp 2017–2027." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did older rounding tools crash on small-radius doors or narrow moldings?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Scaling connected wall or door geometry in place triggers SketchUp C++ crashes. VN Corner Pro v1.3.1 isolates small-radius mesh creation inside a temporary group, clamps inner glass cutouts automatically, caps micro-segments safely, and blocks unsafe offsets with a warning." }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Strict Quads work with QuadFace Tools and SUbD?",
+      "acceptedAnswer": { "@type": "Answer", "text": "On even segment counts (4s, 6s, 8s, 12s), 3-way corners—including saddle corners—use a 3-sector pure-quad grid instead of triangle fans, with curved diagonals flagged soft + smooth + casts_shadows=false so QuadFace Tools and SUbD read 0 triangles on the bevels." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do models stay watertight Solid after rounding?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tested directly inside SketchUp 2026 across 18 live geometry cases (pilaster saddle corners, multi-ring doors, boxes, cylinders, concave rooms, pyramids), producing solid manifolds and zero open vertices in Vertex Tools 2." }
+    }
+  ]
+}
+</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0619BMTDJZ"></script>
 <script>
@@ -88,6 +116,7 @@
     <nav class="nav" aria-label="Primary">
       <a href="../../index.html#catalog" aria-current="page">Catalog</a>
       <a href="../../free-sketchup-plugins/">Free Plugins</a>
+      <a href="../../guides/">Guides</a>
       <a href="../../index.html#install">Install Guide</a>
       <a href="https://www.youtube.com/@SoiDarealest" target="_blank" rel="noopener">YouTube</a>
       <a href="https://github.com/phungtienkts13" target="_blank" rel="noopener">GitHub</a>
@@ -143,8 +172,29 @@
       
 
       
-<div class="detail-block">
-  <h2>Visual Showcase</h2>
+      <div class="detail-block">
+        <h2>Tested in SketchUp 2026 With QuadFace Tools, SUbD &amp; Vertex Tools 2 (v1.3.1)</h2>
+        <p>Verified live across 18 SketchUp 2026 C++ cases (pilaster saddle corners, multi-ring glass doors, cylinders, concave rooms, 200 m far-origin boxes) with isolated micro-scale meshing, BFS manifold winding sync, and split-edge stub cleanup.</p>
+        <div class="table-wrap" style="margin:14px 0;">
+          <table class="spec-table">
+            <thead>
+              <tr><th>Test Geometry</th><th>Strict Quads OFF</th><th>Strict Quads ON (v1.3.1)</th><th>SUbD Level 1</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Pilaster Saddle (47 mm, 6s)</td><td>17.6% quads · 264 tris</td><td><strong>98.8% quads · 0 bevel tris</strong></td><td>2,256 → <strong>1,536 faces (-31.9%)</strong></td></tr>
+              <tr><td>Glass Door Frame (3 mm, 4s)</td><td>43.7% quads · 384 tris</td><td><strong>99.3% quads · 0 bevel tris</strong></td><td>Solid (manifold)</td></tr>
+              <tr><td>Box (47 mm, 6s)</td><td>86.9% quads · 48 tris</td><td><strong>100.0% quads · 0 tris</strong></td><td>2,832 → <strong>2,352 faces (-16.9%)</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure class="gallery-fig">
+          <img src="../../assets/img/vn-corner-subd-compare.jpg" alt="Comparison of Strict Quads OFF vs ON under real SUbD OpenSubdiv Level 1 inside SketchUp 2026" width="960" height="540" loading="lazy">
+          <figcaption>Real SketchUp 2026 + SUbD Level 1 comparison: the 4th box (Strict Quads ON) subdivides seamlessly with 16.9% fewer faces than the 3rd box (OFF). Read the full comparison: <a href="../../guides/roundcorner-alternative-sketchup/" style="color:var(--accent);font-weight:700;">RoundCorner Alternative Guide →</a></figcaption>
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2>Visual Showcase</h2>
   <div class="gallery-stack"><figure class="gallery-fig">
     <img src="../../assets/img/vn-corner-pro.webp" alt="VN Corner Pro 3D Round, 45° Bevel, and Sharp Corner Studio with clean quad topology and Auto-Clamp guard." width="1080" height="608" loading="lazy">
     <figcaption>VN Corner Pro 3D Round, 45° Bevel, and Sharp Corner Studio with clean quad topology and Auto-Clamp guard.</figcaption>
