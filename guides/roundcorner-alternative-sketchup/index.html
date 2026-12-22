@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RoundCorner Crashing or Broken Quads in SketchUp? Tested Alternative (v1.3.1)</title>
-<meta name="description" content="Looking for a standalone RoundCorner alternative in SketchUp 2017–2027? See live SketchUp 2026 tests of VN Corner Pro v1.3.1 with QuadFace Tools, SUbD OpenSubdiv, and Vertex Tools 2.">
+<title>RoundCorner Crashing or Broken Quads in SketchUp? Tested Alternative (v1.3.2)</title>
+<meta name="description" content="Looking for a standalone RoundCorner alternative in SketchUp 2017–2027? See live SketchUp 2026 tests of VN Corner Pro v1.3.2 with QuadFace Tools, SUbD OpenSubdiv, and Vertex Tools 2.">
 <meta name="author" content="Phung Tien KTS (Timmy)">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://phungtienkts13.github.io/guides/roundcorner-alternative-sketchup/">
@@ -19,7 +19,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "RoundCorner Crashing or Broken Quads in SketchUp? Tested Alternative (v1.3.1)",
+  "headline": "RoundCorner Crashing or Broken Quads in SketchUp? Tested Alternative (v1.3.2)",
   "author": { "@type": "Person", "name": "Phung Tien KTS (Timmy)", "url": "https://phungtienkts13.github.io/" },
   "publisher": { "@type": "Person", "name": "Phung Tien KTS" },
   "datePublished": "2026-12-22",
@@ -69,21 +69,21 @@
   <div class="crumb"><div class="container"><a href="../../index.html">Catalog</a> / <a href="../">Guides</a> / <strong>RoundCorner Alternative</strong></div></div>
   <section class="section">
     <div class="container guide-prose">
-      <span class="badge badge-pro">Tested in SketchUp 2026 · v1.3.1</span>
+      <span class="badge badge-pro">Tested in SketchUp 2026 · v1.3.2</span>
       <h1 style="font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin:12px 0 14px;">RoundCorner Crashing or Messy Quads in SketchUp? Tested Solid Alternative</h1>
-      <p class="detail-lead">Real feedback from an architect rounding a 3 mm multi-ring glass door led directly to the v1.3.1 rewrite of VN Corner Pro — here is what actually caused the crash and the live test results with QuadFace Tools, SUbD, and Vertex Tools 2.</p>
+      <p class="detail-lead">Real feedback from an architect rounding a 3 mm multi-ring glass door led directly to the v1.3.2 rewrite of VN Corner Pro — here is what actually caused the crash and the live test results with QuadFace Tools, SUbD, and Vertex Tools 2.</p>
 
       <h2>What Actually Happens Under the Hood</h2>
       <p>Two common failure points hit small-radius architectural fillets (2–6 mm on doors, cabinets, and window frames):</p>
       <ul>
-        <li><strong>In-place 100× scaling on connected meshes:</strong> Scaling a whole wall/door group temporarily to avoid SketchUp's 0.001" tolerance can trigger BugSplats. In v1.3.1, only the isolated bevel mesh is created inside a temporary group and scaled back before exploding.</li>
+        <li><strong>In-place 100× scaling on connected meshes:</strong> Scaling a whole wall/door group temporarily to avoid SketchUp's 0.001" tolerance can trigger BugSplats. In v1.3.2, only the isolated bevel mesh is created inside a temporary group and scaled back before exploding.</li>
         <li><strong>Triangle pole fans on 3-way &amp; saddle corners:</strong> Standard latitude/longitude corner caps put 6 triangles at a pole. SketchUp still shows soft diagonals as dashed lines when Hidden Geometry is on, so you notice the real difference when passing the mesh to <strong>QuadFace Tools</strong> or <strong>SUbD</strong>.</li>
       </ul>
 
       <h2>Live Test Results (SketchUp 2026 + QuadFace Tools + SUbD v2)</h2>
       <div class="table-wrap" style="margin:14px 0;">
         <table class="spec-table">
-          <thead><tr><th>Model</th><th>Strict Quads OFF</th><th>Strict Quads ON (v1.3.1)</th><th>SUbD Level 1</th></tr></thead>
+          <thead><tr><th>Model</th><th>Strict Quads OFF</th><th>Strict Quads ON (v1.3.2)</th><th>SUbD Level 1</th></tr></thead>
           <tbody>
             <tr><td>Pilaster Saddle (47 mm, 6s)</td><td>17.6% quads · 264 tris</td><td><strong>98.8% quads · 0 bevel tris</strong></td><td>2,256 → <strong>1,536 faces (-31.9%)</strong></td></tr>
             <tr><td>Glass Door Frame (3 mm, 4s)</td><td>43.7% quads · 384 tris</td><td><strong>99.3% quads · 0 bevel tris</strong></td><td>Solid (manifold)</td></tr>
@@ -112,7 +112,7 @@
       </div>
 
       <div class="guide-callout">
-        <strong>Try VN Corner Pro v1.3.1 (No LibFredo6 Needed)</strong><br>
+        <strong>Try VN Corner Pro v1.3.2 (No LibFredo6 Needed)</strong><br>
         Standalone pure Ruby (.RBZ), Windows &amp; macOS, SketchUp 2017–2027. Includes 7-day trial or $5 one-time Gumroad license.
         <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;">
           <a class="btn btn-accent btn-sm" href="https://phungtienkts.gumroad.com/l/vncorner" target="_blank" rel="noopener">Get VN Corner Pro ($5)</a>
