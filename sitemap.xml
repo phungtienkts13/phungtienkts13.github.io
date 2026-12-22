@@ -19,6 +19,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://phungtienkts13.github.io/guides/align-3d-text-wall-sketchup/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://phungtienkts13.github.io/guides/flatten-cad-dwg-sketchup/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -89,6 +95,12 @@
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://phungtienkts13.github.io/plugins/vn-drop-pro/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://phungtienkts13.github.io/plugins/vn-flatten-pro/</loc>

@@ -7,6 +7,7 @@ Standalone `.RBZ` SketchUp extensions built by a practicing architect (**Timmy**
 - **YouTube Demos:** https://www.youtube.com/@SoiDarealest
 
 ## Free SketchUp Plugins ($0+)
+- [VN Drop Pro — Attach & Align 3D Text to Any Wall or Slope](https://phungtienkts13.github.io/plugins/vn-drop-pro/) (`https://phungtienkts.gumroad.com/l/vndrop`)
 - [VN Flatten Pro — Flatten 2D CAD / DWG to Z=0](https://phungtienkts13.github.io/plugins/vn-flatten-pro/) (`https://phungtienkts.gumroad.com/l/chbnc`)
 - [VN Clean Edge — Purge Stray & Coplanar Edges](https://phungtienkts13.github.io/plugins/vn-clean-edge/) (`https://phungtienkts.gumroad.com/l/jqrwuq`)
 - [VN Calculator Pro — 3D Area & Length Takeoff](https://phungtienkts13.github.io/plugins/vn-calculator-pro/) (`https://phungtienkts.gumroad.com/l/vncalculator`)
@@ -20,6 +21,7 @@ Standalone `.RBZ` SketchUp extensions built by a practicing architect (**Timmy**
 - [VN Surface Pro — Freeform Roofs, Waffle & Diagrid](https://phungtienkts13.github.io/plugins/vn-surface-pro/)
 
 ## Practical Guides
+- [How to Align & Drop 3D Text onto Any Wall or Sloped Face](https://phungtienkts13.github.io/guides/align-3d-text-wall-sketchup/)
 - [How to Flatten 2D CAD / DWG to Z=0 in SketchUp](https://phungtienkts13.github.io/guides/flatten-cad-dwg-sketchup/)
 - [RoundCorner Crashing or Messy Quads? Tested Alternative](https://phungtienkts13.github.io/guides/roundcorner-alternative-sketchup/)
 - [How to Drape Real-Time Cloth & Curtains in SketchUp](https://phungtienkts13.github.io/guides/cloth-simulation-sketchup/)

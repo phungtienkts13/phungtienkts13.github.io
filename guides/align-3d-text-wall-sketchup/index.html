@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Align &amp; Drop 3D Text onto Any Wall or Sloped Face in SketchUp (Free Tool)</title>
+<meta name="description" content="Stop manually rotating and moving floating 3D Text onto walls, sloped roofs, and curved facades in SketchUp. Learn a fast free workflow using VN Drop Pro ($0+) with exact mm offset.">
+<meta name="author" content="Phung Tien KTS (Timmy)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://phungtienkts13.github.io/guides/align-3d-text-wall-sketchup/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Align &amp; Drop 3D Text onto Any Wall or Sloped Face in SketchUp">
+<meta property="og:image" content="https://phungtienkts13.github.io/assets/img/flow-vn-drop-pro.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Align & Drop 3D Text onto Any Wall or Sloped Face in SketchUp (Free Tool)",
+  "author": { "@type": "Person", "name": "Phung Tien KTS (Timmy)", "url": "https://phungtienkts13.github.io/" },
+  "publisher": { "@type": "Person", "name": "Phung Tien KTS" },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "image": "https://phungtienkts13.github.io/assets/img/flow-vn-drop-pro.jpg",
+  "mainEntityOfPage": "https://phungtienkts13.github.io/guides/align-3d-text-wall-sketchup/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How do I put 3D Text flat on an angled wall in SketchUp?", "acceptedAnswer": { "@type": "Answer", "text": "Select your 3D Text group, activate VN Drop Pro (free $0+), pick Align to Face with your desired mm offset, then click the angled wall once." } },
+    { "@type": "Question", "name": "How do I keep a multi-part logo and backing plate aligned when attaching to a wall?", "acceptedAnswer": { "@type": "Answer", "text": "Select both the backing plate and the raised letters, set Grouping to As Assembly, and click the wall — VN Drop Pro rotates the entire set rigidly around its shared center so depth steps stay exact." } }
+  ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0619BMTDJZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0619BMTDJZ');
+  document.addEventListener('click', function(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (a && (a.getAttribute('href') || '').indexOf('gumroad.com') !== -1) {
+      gtag('event', 'gumroad_click', { link_url: a.getAttribute('href'), page_path: location.pathname });
+    }
+  });
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="../../index.html"><span class="brand-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><polygon points="12,2.5 20.5,7.2 20.5,16.8 12,21.5 3.5,16.8 3.5,7.2"/><path d="M12 2.5V12m0 0l8.5-4.8M12 12L3.5 7.2M12 12v9.5"/></svg></span><span>Phung Tien KTS</span><span class="brand-sub">SketchUp Tools</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../../index.html#catalog">Catalog</a>
+      <a href="../../free-sketchup-plugins/">Free Plugins</a>
+      <a href="../" aria-current="page">Guides</a>
+      <a href="https://www.youtube.com/@SoiDarealest" target="_blank" rel="noopener">YouTube</a>
+      <a class="nav-cta" href="https://phungtienkts.gumroad.com/" target="_blank" rel="noopener">Gumroad Store</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="crumb"><div class="container"><a href="../../index.html">Catalog</a> / <a href="../">Guides</a> / <strong>Align 3D Text to Any Wall</strong></div></div>
+  <section class="section">
+    <div class="container guide-prose">
+      <span class="badge badge-free">Free Workflow · SketchUp 2017–2027</span>
+      <h1 style="font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin:12px 0 14px;">How to Align &amp; Drop 3D Text onto Any Wall or Sloped Face in SketchUp</h1>
+      <p class="detail-lead">Moving floating signage onto rotated walls, sloped roofs, or curved reception backdrops by hand takes far too many rotate and move steps. Here is a quick one-click workflow using a free pure-Ruby tool.</p>
+
+      <figure class="gallery-fig" style="margin:18px 0;">
+        <img src="../../assets/img/flow-vn-drop-pro.jpg" alt="Curved stone lobby wall with aligned 3D ATELIER signage beside angled concrete panel" width="1200" height="675">
+      </figure>
+
+      <h2>Common Mistakes When Placing Signage Manually</h2>
+      <ul>
+        <li><strong>Reversed wall faces:</strong> Single-face walls pointing away from the camera often pull glued components behind the surface.</li>
+        <li><strong>Z-fighting during rendering:</strong> Seating letters at exact 0 mm flush can shimmer in real-time render engines — a 2–5 mm mounting offset creates crisp shadow gaps.</li>
+        <li><strong>Broken spacing on curved walls:</strong> Dropping a single wide word onto a cylinder leaves outer letters floating in mid-air unless each letter snaps along its own ray.</li>
+      </ul>
+
+      <h2>Fast 3-Step Workflow (Free, No Extra Libraries)</h2>
+      <ol>
+        <li>Install <a href="../../plugins/vn-drop-pro/" style="color:var(--accent);font-weight:700;">VN Drop Pro</a> (free <code>$0+</code> standalone <code>.rbz</code>, works on Windows &amp; macOS for SketchUp 2017–2027).</li>
+        <li>Select your 3D Text, logo, or group of individual letter groups. Open the <strong>VN Drop Pro Studio</strong> button (or click <strong>Pick Face &amp; Drop</strong> directly on the toolbar).</li>
+        <li>Pick your setup and click the target face once:
+          <ul>
+            <li><strong>Flat vertical or sloped walls:</strong> <em>Align to Face</em> + <em>Perp. Plane</em> + <code>2–5 mm</code> offset.</li>
+            <li><strong>Curved reception walls:</strong> <em>Follow Surface</em> + <em>Per Item</em> so each letter hits the real wall depth.</li>
+            <li><strong>Backed logos / layered signage:</strong> <em>As Assembly</em> so backing plate and raised letters rotate together preserving exact step depth.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <div class="guide-callout">
+        <strong>Download VN Drop Pro Free ($0+)</strong><br>
+        Pure Ruby, 3 clear toolbar icons (Studio, Pick Face &amp; Drop, Quick Drop Z=0), VCB offset control, and single-step Undo.
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="btn btn-accent btn-sm" href="https://phungtienkts.gumroad.com/l/vndrop" target="_blank" rel="noopener">Free .RBZ on Gumroad</a>
+          <a class="btn btn-outline btn-sm" href="../../plugins/vn-drop-pro/">Plugin Details</a>
+        </div>
+      </div>
+
+      <h2>Useful Shortcuts While Picking</h2>
+      <p>Press <code>Tab</code> to toggle Keep Rotation / Align to Face, <code>F</code> to flip Front/Back, <code>B</code> to switch Per Item / As Assembly, <code>↑/↓</code> for ±1 mm offset, or type any mm value directly into SketchUp's VCB.</p>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container footer-grid"><div><strong style="color:var(--ink);">Phung Tien KTS (Timmy)</strong> · <a href="mailto:phungtien.kts@gmail.com" style="color:var(--accent);font-weight:600;">phungtien.kts@gmail.com</a></div><div class="footer-links"><a href="../../index.html">Catalog</a><a href="../../free-sketchup-plugins/">Free Plugins</a><a href="../">Guides</a></div></div></footer>
+</body>
+</html>
