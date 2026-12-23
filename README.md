@@ -19,6 +19,7 @@ Standalone `.RBZ` SketchUp extensions built by a practicing architect (**Timmy**
 - [VN Solid Pro — BVH Solid Inspector & Auto-Repair](https://phungtienkts13.github.io/plugins/vn-solid-pro/)
 - [VN PushPull Pro — Standalone Joint Push Pull](https://phungtienkts13.github.io/plugins/vn-pushpull-pro/)
 - [VN Surface Pro — Freeform Roofs, Waffle & Diagrid](https://phungtienkts13.github.io/plugins/vn-surface-pro/)
+- [VN Stair Pro — Parametric U-Winder, Floating Spine & Spiral Stairs (No Key)](https://phungtienkts13.github.io/plugins/vn-stair-pro/)
 
 ## Practical Guides
 - [How to Align & Drop 3D Text onto Any Wall or Sloped Face](https://phungtienkts13.github.io/guides/align-3d-text-wall-sketchup/)
