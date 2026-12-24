@@ -22,6 +22,7 @@ Standalone `.RBZ` SketchUp extensions built by a practicing architect (**Timmy**
 - [VN Stair Pro — Parametric U-Winder, Floating Spine & Spiral Stairs (No Key)](https://phungtienkts13.github.io/plugins/vn-stair-pro/)
 
 ## Practical Guides
+- [How to Get Real Dark Mode in SketchUp on Windows (Safe on Save)](https://phungtienkts13.github.io/guides/dark-mode-sketchup-windows/) (**#1 Bestseller**)
 - [How to Align & Drop 3D Text onto Any Wall or Sloped Face](https://phungtienkts13.github.io/guides/align-3d-text-wall-sketchup/)
 - [How to Flatten 2D CAD / DWG to Z=0 in SketchUp](https://phungtienkts13.github.io/guides/flatten-cad-dwg-sketchup/)
 - [RoundCorner Crashing or Messy Quads? Tested Alternative](https://phungtienkts13.github.io/guides/roundcorner-alternative-sketchup/)
