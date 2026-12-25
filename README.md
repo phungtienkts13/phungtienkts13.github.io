@@ -13,7 +13,9 @@ Standalone `.RBZ` SketchUp extensions built by a practicing architect (**Timmy**
 - [VN Calculator Pro — 3D Area & Length Takeoff](https://phungtienkts13.github.io/plugins/vn-calculator-pro/) (`https://phungtienkts.gumroad.com/l/vncalculator`)
 - [VN Scene Export Pro — Batch Export 4K PNG/JPG](https://phungtienkts13.github.io/plugins/vn-scene-export-pro/) (`https://phungtienkts.gumroad.com/l/vnsceneexport`)
 
-## Popular Pro Tools ($5–$10, 7-Day Trials)
+## Popular Pro Tools ($5–$10, 7-Day Free Trials)
+- [VN AI Agent — 30 CAD & QuadFace Tools, Image-to-3D, 2K Flow Render & Local MCP (7-Day Trial $0)](https://phungtienkts13.github.io/plugins/vn-ai-agent/)
+- [VNArchSite — Real-World 3D City Map, Site Analysis & 3D-Printable STL (7-Day Trial $0)](https://phungtienkts13.github.io/plugins/vn-archsite/)
 - [VN Corner Pro v1.3.1 — RoundCorner Alternative (0 bevel tris in QuadFace Tools & SUbD)](https://phungtienkts13.github.io/plugins/vn-corner-pro/)
 - [VN Cloth Pro V2 — 60 FPS C++ Cloth Simulation](https://phungtienkts13.github.io/plugins/vn-cloth-pro/) ([25s YouTube Short](https://youtube.com/shorts/0_jJlxK9JLU))
 - [VN Solid Pro — BVH Solid Inspector & Auto-Repair](https://phungtienkts13.github.io/plugins/vn-solid-pro/)
